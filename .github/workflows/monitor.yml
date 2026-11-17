@@ -1,4 +1,4 @@
-name: OU Results Monitor
+name: Academic Updates Watch
 
 on:
   workflow_dispatch: {}
